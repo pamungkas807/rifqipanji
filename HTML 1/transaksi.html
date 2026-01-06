@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Transaksi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🛒 Store</h2>
+    <a href="index.html">Dashboard</a>
+    <a href="transaksi.html" class="active">Transaksi</a>
+    <a href="profil.html">Profil</a>
+</div>
+
+<div class="content">
+    <h1>Transaksi Penjualan</h1>
+
+    <div class="form-card">
+        <input type="text" id="barang" placeholder="Nama Barang">
+        <input type="number" id="harga" placeholder="Harga">
+        <input type="number" id="jumlah" placeholder="Jumlah">
+
+        <button onclick="prosesTransaksi()">Proses</button>
+
+        <h3>Total: Rp <span id="total">0</span></h3>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+body { margin:0; font-family:Segoe UI; display:flex; background:#f4f6f8; }
+.sidebar {
+    width:220px; background:#4e54c8; color:white;
+    height:100vh; padding:20px;
+}
+.sidebar a {
+    display:block; color:white; text-decoration:none;
+    padding:10px; margin:5px 0; border-radius:6px;
+}
+.sidebar a.active, .sidebar a:hover {
+    background:rgba(255,255,255,0.2);
+}
+.content { flex:1; padding:30px; }
+.cards { display:flex; gap:20px; }
+.card {
+    background:white; padding:20px; border-radius:12px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1); flex:1;
+}
+.form-card {
+    background:white; padding:20px; width:300px;
+    border-radius:12px; box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+input, select, button {
+    width:100%; padding:10px; margin:8px 0;
+}
+button {
+    background:#4e54c8; color:white;
+    border:none; border-radius:6px; font-weight:bold;
+}
+.profile-card {
+    background:white; padding:30px; width:300px;
+    border-radius:12px; box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
